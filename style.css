@@ -1,0 +1,24 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+body{
+   background-color: gray;
+   color:green;
+}
+
+.hero{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   margin: 200px;
+   font-size: 100px;
+   background-color: black; 
+   border-radius: 5px;
+   backdrop-filter: blur(10px);
+}
+
+
+
